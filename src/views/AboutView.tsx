@@ -5,6 +5,7 @@ import { CompanyStory } from "@/components/sections/CompanyStory";
 import { CoreValues } from "@/components/sections/CoreValues";
 import { LeadershipGrid } from "@/components/sections/LeadershipGrid";
 import { DualHubPresence } from "@/components/sections/DualHubPresence";
+import { SisterCompany } from "@/components/sections/SisterCompany";
 import { CareerTeaser } from "@/components/sections/CareerTeaser";
 import { CtaBanner } from "@/components/sections/CtaBanner";
 
@@ -43,6 +44,9 @@ export function AboutView({ locale }: { locale: Locale }) {
 
       {/* 5. Dual Hub Presence (Stockholm HQ & Sliema Malta Hub) */}
       <DualHubPresence />
+
+      {/* 5b. The team's other company: EventPartner */}
+      <SisterCompany />
 
       {/* 6. Career Teaser (Link to /jobba-hos-oss) */}
       <CareerTeaser />
