@@ -1,5 +1,6 @@
 import React from "react";
-import type { Locale } from "@/i18n/config";
+import { jsonLdString, type Locale } from "@/i18n/config";
+import { getFaqs } from "@/data/faq";
 import { ServicesHero } from "@/components/sections/ServicesHero";
 import { ServicesDeepDive } from "@/components/sections/ServicesDeepDive";
 import { ComparisonTable } from "@/components/sections/ComparisonTable";
@@ -45,6 +46,22 @@ export function ServicesView({ locale }: { locale: Locale }) {
 
       {/* 4. Embedded 6-Step Pilot Timeline & Methodology */}
       <PilotTimeline />
+
+      {/* Strukturerad data för frågorna nedan (samma text som visas på sidan) */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLdString({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: getFaqs(locale).map((f) => ({
+              "@type": "Question",
+              name: f.question,
+              acceptedAnswer: { "@type": "Answer", text: f.answer },
+            })),
+          }),
+        }}
+      />
 
       {/* 5. Service & Delivery FAQ Accordion */}
       <FaqAccordion

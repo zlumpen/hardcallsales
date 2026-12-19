@@ -1,6 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
-import { languageAlternates } from "@/i18n/config";
+import { languageAlternates, OG_IMAGES } from "@/i18n/config";
 import { LeaderProfileView, LEADER_SLUGS, getLeader } from "@/views/LeaderProfileView";
 
 export function generateStaticParams() {
@@ -19,6 +19,7 @@ export async function generateMetadata({
     title: `${leader.name} — ${leader.role}`,
     description: leader.tagline,
     openGraph: {
+      images: OG_IMAGES,
       title: `${leader.name} — Hard Call Sales`,
       description: leader.tagline,
     },

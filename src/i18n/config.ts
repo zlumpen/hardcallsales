@@ -75,3 +75,40 @@ export function languageAlternates(svPath: string, locale: Locale) {
     languages: { sv: svPath, en: enPath, "x-default": svPath },
   };
 }
+
+/** Delningsbild som varje sidas openGraph pekar på (openGraph ärvs inte fältvis mellan segment). */
+export const OG_IMAGES = [{ url: "/opengraph-image", width: 1200, height: 630 }];
+
+/** Strukturerad data: organisationen och webbplatsen. Endast uppgifter som står på sajten. */
+export function siteJsonLd() {
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "Hard Call Sales",
+      url: SITE_URL,
+      logo: `${SITE_URL}/icon.png`,
+      description:
+        "B2B-leadgenerering, mötesbokning och kalla samtal för IT- och SaaS-bolag.",
+      address: [
+        { "@type": "PostalAddress", addressLocality: "Stockholm", addressCountry: "SE" },
+        { "@type": "PostalAddress", addressLocality: "Sliema", addressCountry: "MT" },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "Hard Call Sales",
+      inLanguage: ["sv", "en"],
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+  ];
+}
+
+/** Säker serialisering av JSON-LD (enligt Next-dokumentationen). */
+export function jsonLdString(data: unknown) {
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}
