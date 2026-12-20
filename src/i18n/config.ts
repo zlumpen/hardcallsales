@@ -98,6 +98,7 @@ export function siteJsonLd() {
       sameAs: [
         "https://www.linkedin.com/company/hard-call-sales/",
         "https://www.instagram.com/hardcallsales/",
+        "https://www.facebook.com/profile.php?id=100065179287059",
       ],
     },
     {

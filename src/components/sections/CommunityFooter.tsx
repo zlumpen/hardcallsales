@@ -92,6 +92,9 @@ export const CommunityFooter: React.FC = () => {
                 <li>
                   <a href="https://www.instagram.com/hardcallsales/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
                 </li>
+                <li>
+                  <a href="https://www.facebook.com/profile.php?id=100065179287059" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Facebook</a>
+                </li>
               </ul>
             </div>
 
