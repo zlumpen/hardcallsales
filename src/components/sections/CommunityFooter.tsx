@@ -87,13 +87,10 @@ export const CommunityFooter: React.FC = () => {
               </span>
               <ul className="space-y-3 text-xs sm:text-[13px] text-[#A8A8A8]">
                 <li>
-                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
+                  <a href="https://www.linkedin.com/company/hard-call-sales/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
                 </li>
                 <li>
-                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
-                </li>
-                <li>
-                  <a href="https://x.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">X</a>
+                  <a href="https://www.instagram.com/hardcallsales/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
                 </li>
               </ul>
             </div>

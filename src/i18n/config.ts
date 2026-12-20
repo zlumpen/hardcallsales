@@ -95,6 +95,10 @@ export function siteJsonLd() {
         { "@type": "PostalAddress", addressLocality: "Stockholm", addressCountry: "SE" },
         { "@type": "PostalAddress", addressLocality: "Sliema", addressCountry: "MT" },
       ],
+      sameAs: [
+        "https://www.linkedin.com/company/hard-call-sales/",
+        "https://www.instagram.com/hardcallsales/",
+      ],
     },
     {
       "@context": "https://schema.org",
