@@ -6,7 +6,7 @@ import { CommunityFooter } from "@/components/sections/CommunityFooter";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { CalProvider } from "@/components/cal/CalProvider";
 import { HtmlLang } from "@/i18n/HtmlLang";
-import { SITE_URL } from "@/i18n/config";
+import { SITE_URL, OG_IMAGES, siteJsonLd, jsonLdString } from "@/i18n/config";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -27,6 +27,8 @@ export const metadata: Metadata = {
   },
   description:
     "Specialister på B2B-leadgenerering, mötesbokning och kalla samtal för IT- och SaaS-bolag. 3-månaders pilotmodell med 10–100 möten/månad utan lång bindningstid.",
+  openGraph: { siteName: "Hard Call Sales", type: "website", images: OG_IMAGES },
+  twitter: { card: "summary_large_image", images: ["/opengraph-image"] },
 };
 
 export default function RootLayout({
@@ -40,6 +42,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
     >
       <body className="min-h-screen flex flex-col bg-[#0A0A0A] text-white selection:bg-[#7851A9] selection:text-white">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(siteJsonLd()) }} />
         <HtmlLang />
         <CalProvider />
         <SmoothScroll>
