@@ -6,7 +6,7 @@ import { AboutView } from "@/views/AboutView";
 export const metadata: Metadata = {
   title: "About Us & the Team — The people behind the calls",
   description:
-    "Get to know Hard Call Sales. We combine world-leading AI technology and LinkedClient with senior B2B sales reps from our hubs in Stockholm and Sliema, Malta.",
+    "Get to know Hard Call Sales. We combine world-leading AI technology with senior B2B sales reps from our hubs in Stockholm and Sliema, Malta.",
   openGraph: {
     images: OG_IMAGES,
     title: "About Us — Hard Call Sales",

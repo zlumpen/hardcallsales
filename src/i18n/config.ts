@@ -18,7 +18,6 @@ export const ROUTE_MAP: Record<string, string> = {
   "/boka-mote": "/en/book-a-meeting",
   "/om": "/en/about",
   "/jobba-hos-oss": "/en/careers",
-  "/linkedclient": "/en/linkedclient",
 };
 
 const EN_TO_SV: Record<string, string> = Object.fromEntries(

@@ -37,7 +37,7 @@ const WORKFLOW_STAGES = [
       "Dynamisk anpassning efter mottagarens roll och bransch",
       "Inbyggd invändningsmatris för snabba relevanta svar",
     ],
-    tech: ["LinkedClient LLM", "Prompt Optimizer", "Tone Engine"],
+    tech: ["LLM", "Prompt Optimizer", "Tone Engine"],
   },
   {
     step: "03",
@@ -84,7 +84,7 @@ export const WorkflowArchitecture: React.FC = () => {
             Fyra steg från marknadssignal till bokat säljmöte
           </h2>
           <p className="text-base sm:text-lg text-[#6E6E6E] leading-relaxed">
-            LinkedClient kombinerar intelligent databerikning, avancerad maskininlärning och erfarna säljares personliga avslut i ett helintegrerat flöde.
+            Vi kombinerar intelligent databerikning, avancerad maskininlärning och erfarna säljares personliga avslut i ett helintegrerat flöde.
           </p>
         </div>
 

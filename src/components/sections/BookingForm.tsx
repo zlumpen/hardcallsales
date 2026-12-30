@@ -70,8 +70,8 @@ const INTEREST_OPTIONS = [
     icon: Users,
   },
   {
-    id: "linkedclient",
-    label: "LinkedClient AI-Agent",
+    id: "ai-outreach",
+    label: "AI-outreach",
     desc: "AI-outreach & live demo",
     icon: Bot,
   },
@@ -102,7 +102,7 @@ const getInitialInterest = (serviceParam: string): string => {
 const INTEREST_TEXT_EN: Record<string, { label: string; desc: string }> = {
   motesbokning: { label: "B2B Appointment Setting", desc: "10–100 booked meetings per month" },
   fullstack: { label: "Full-Stack Sales Team", desc: "Complete SDR function & outreach" },
-  linkedclient: { label: "LinkedClient AI Agent", desc: "AI outreach & live demo" },
+  "ai-outreach": { label: "AI Outreach", desc: "AI outreach & live demo" },
   pilotstart: { label: "Pilot Start (3 mo)", desc: "Try it with no lock-in" },
   ovrigt: { label: "Other / Advisory", desc: "Pipeline analysis & advisory" },
 };

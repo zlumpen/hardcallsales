@@ -186,12 +186,12 @@ export const CASE_STUDIES: CaseStudy[] = [
     challenge:
       "Allt om Juridik behövde accelerera försäljningen av sina digitala juridiska rådgivningsabonnemang mot svenska SME-bolag och ekonomichefer.",
     solution:
-      "Skräddarsydd kampanj med LinkedClient AI-agent i kombination med personlig telefonuppföljning fokuserad på riskminimering och juridisk trygghet.",
+      "Skräddarsydd kampanj med AI-agent i kombination med personlig telefonuppföljning fokuserad på riskminimering och juridisk trygghet.",
     outcome:
       "Över 150 kvalificerade möten ledde till en snabb ökning av årliga återkommande intäkter (ARR) och stark konvertering.",
     keyDeliverables: [
       "Segmenterad outreach mot svenska bolag 10–200 anställda",
-      "LinkedClient flerstegssekvenser via LinkedIn och e-post",
+      "Flerstegssekvenser via LinkedIn och e-post",
       "Direktbokning i kalendrar med automatisk SMS- och mejlpåminnelse",
     ],
     quote: {
@@ -268,7 +268,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: "quote-4",
-    quote: "Med LinkedClient och HCS erfarna mötesbokare har vi kunnat öppna dörrar till Nordens största fastighetsägare på rekordtid.",
+    quote: "Med HCS erfarna mötesbokare har vi kunnat öppna dörrar till Nordens största fastighetsägare på rekordtid.",
     highlightText: "rekordtid",
     author: "Marknadschef",
     role: "Head of Sales Nordic",

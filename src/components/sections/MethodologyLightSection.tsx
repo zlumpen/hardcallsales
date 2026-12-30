@@ -17,7 +17,7 @@ const METHODOLOGY_ITEMS = [
   {
     num: "02",
     tag: "LinkedIn & AI",
-    title: "Nätverksbyggande & LinkedClient-agenten",
+    title: "Nätverksbyggande & AI-agenten",
     desc: "Vi kopplar upp era profiler mot 100M+ globala beslutsfattare och värmer upp era prospekts med intelligenta touchpoints innan säljteamet ringer.",
     points: ["100M+ global databas", "Profiloptimering & dialoger", "Full CRM-synk (HubSpot/Salesforce)"],
   },

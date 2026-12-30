@@ -32,7 +32,7 @@ console.log("--- SUITE 1: BookingForm Logic & Validation Tests ---");
 const INTEREST_OPTIONS = [
   { id: "motesbokning", label: "Mötesbokning B2B" },
   { id: "fullstack", label: "Fullstack Säljteam" },
-  { id: "linkedclient", label: "LinkedClient AI-Agent" },
+  { id: "ai-outreach", label: "AI-outreach" },
   { id: "pilotstart", label: "Pilotstart (3 mån)" },
   { id: "ovrigt", label: "Övrigt / Rådgivning" },
 ];
@@ -77,7 +77,7 @@ test("BookingForm: Valid complete submission passes with zero errors", () => {
     company: "Zaitex AB",
     email: "fabian@zaitex.se",
     phone: "+46 70 850 63 04",
-    interest: "linkedclient",
+    interest: "ai-outreach",
     industry: "SaaS & Molntjänster",
     meetingVolume: "25–50 möten per månad",
     revenueBracket: "10 – 50 MSEK",
@@ -192,8 +192,8 @@ test("BookingForm: Prop initialService matching logic", () => {
     );
   };
 
-  assert.equal(matchService("linkedclient")?.id, "linkedclient");
-  assert.equal(matchService("LINKEDCLIENT")?.id, "linkedclient");
+  assert.equal(matchService("ai-outreach")?.id, "ai-outreach");
+  assert.equal(matchService("AI-OUTREACH")?.id, "ai-outreach");
   assert.equal(matchService("Mötesbokning")?.id, "motesbokning");
   assert.equal(matchService("pilotstart")?.id, "pilotstart");
   assert.equal(matchService("fullstack")?.id, "fullstack");
@@ -415,7 +415,7 @@ test("RoiCalculator: Currency formatter sv-SE stability", () => {
 });
 
 // ============================================================================
-// SUITE 4: AiOutreachSimulator & LinkedClientShowcase State Machines
+// SUITE 4: AiOutreachSimulator & Showcase State Machines
 // ============================================================================
 console.log("\n--- SUITE 4: Simulator & Showcase State Machine Integrity ---");
 
@@ -445,7 +445,7 @@ test("AiOutreachSimulator: Stepper boundary safety", () => {
   assert.equal(activeStepIdx, 3, "Next at max stays at 3");
 });
 
-test("LinkedClientShowcase: Scenario index mapping", () => {
+test("Showcase: Scenario index mapping", () => {
   const CHAT_SCENARIOS = [
     { id: "saas", label: "SaaS Tillväxt" },
     { id: "enterprise", label: "Enterprise IT" },
@@ -467,7 +467,6 @@ console.log("\n--- SUITE 5: Navigation & Route Contract Integrity ---");
 const VALID_ROUTES = [
   "/",
   "/tjanster",
-  "/linkedclient",
   "/kunder",
   "/om",
   "/jobba-hos-oss",
@@ -476,7 +475,6 @@ const VALID_ROUTES = [
 
 const MAIN_NAV_ITEMS = [
   { label: "Tjänster", href: "/tjanster" },
-  { label: "LinkedClient", href: "/linkedclient", badge: "AI" },
   { label: "Kunder", href: "/kunder" },
   { label: "Om oss", href: "/om" },
   { label: "Karriär", href: "/jobba-hos-oss" },
