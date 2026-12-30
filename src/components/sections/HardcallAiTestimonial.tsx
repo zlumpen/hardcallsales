@@ -3,7 +3,7 @@ import { Quote, Sparkles, CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Badge } from "@/components/ui/Badge";
 
-export const LinkedClientTestimonial: React.FC = () => {
+export const HardcallAiTestimonial: React.FC = () => {
   return (
     <section className="w-full bg-[#FAFAFA] text-[#0F0F0F] py-20 sm:py-28 border-b border-[#E6E6E6] relative">
       <Container size="wide">
@@ -44,7 +44,7 @@ export const LinkedClientTestimonial: React.FC = () => {
 
             {/* Quote Text */}
             <blockquote className="text-xl sm:text-2xl lg:text-3xl font-medium text-[#0F0F0F] leading-snug tracking-tight mb-8">
-              ”Första året vi började jobba med Hard Call Sales och LinkedClient mer än dubblade vi vår omsättning.
+              ”Första året vi började jobba med Hard Call Sales mer än dubblade vi vår omsättning.
               Att kunna skala mötesbokningen utan att anställa och lära upp ett eget SDR-team har varit helt avgörande för vår tillväxtresa.”
             </blockquote>
 

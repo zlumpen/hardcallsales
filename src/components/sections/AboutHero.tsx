@@ -17,7 +17,7 @@ const COPY = {
     facts: [
       { label: "Grundat", value: "Stockholm & Malta" },
       { label: "Metodik", value: "10 000+ timmar / säljare" },
-      { label: "AI-Partner", value: "Certifierad LinkedClient" },
+      { label: "AI-system", value: "Hardcall AI" },
       { label: "Mötesgaranti", value: "3 månaders pilot" },
     ],
   },
@@ -30,7 +30,7 @@ const COPY = {
     facts: [
       { label: "Founded", value: "Stockholm & Malta" },
       { label: "Methodology", value: "10,000+ hours / sales rep" },
-      { label: "AI Partner", value: "Certified LinkedClient" },
+      { label: "AI system", value: "Hardcall AI" },
       { label: "Meeting guarantee", value: "3-month pilot" },
     ],
   },

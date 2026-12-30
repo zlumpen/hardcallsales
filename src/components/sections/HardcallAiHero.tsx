@@ -54,7 +54,7 @@ const PILL_COPY: Record<Locale, Omit<WorkflowPill, "icon">[]> = {
       label: "AI Dialog",
       tag: "# Kvalificerad SQL",
       description:
-        "Världens första AI-säljagent för en naturlig dialog, bemöter invändningar och väcker genuint köpintresse.",
+        "AI-agenten för en naturlig dialog, bemöter invändningar och väcker genuint köpintresse.",
     },
     {
       id: "closing",
@@ -84,7 +84,7 @@ const PILL_COPY: Record<Locale, Omit<WorkflowPill, "icon">[]> = {
       label: "AI Dialogue",
       tag: "# Qualified SQL",
       description:
-        "The world's first AI sales agent for natural dialogue: it handles objections and sparks genuine buying intent.",
+        "The AI agent keeps a natural dialogue going: it handles objections and sparks genuine buying intent.",
     },
     {
       id: "closing",
@@ -98,26 +98,26 @@ const PILL_COPY: Record<Locale, Omit<WorkflowPill, "icon">[]> = {
 
 const COPY = {
   sv: {
-    portalAlt: "LinkedClient 3D Aperture Portal",
-    eyebrow: "Världens första AI-Sales agent:",
+    portalAlt: "Hardcall AI 3D Aperture Portal",
+    eyebrow: "Vårt eget system för AI-outreach:",
     headline: "Framtiden är äntligen här och knackar på.",
     lead: "När vi kombinerar autonom AI-outreach med traditionella cold calls bokar vi nykundsmöten som i mycket högre grad leder till affärer.",
     addTab: "Add tab",
     cta: "Boka en live-demo",
-    badge: "Certified LinkedClient Partner",
+    badge: "Byggt av Hard Call Sales",
   },
   en: {
-    portalAlt: "LinkedClient 3D aperture portal",
-    eyebrow: "The world's first AI sales agent:",
+    portalAlt: "Hardcall AI 3D aperture portal",
+    eyebrow: "Our own AI outreach system:",
     headline: "The future is finally here, and it's knocking.",
     lead: "By combining autonomous AI outreach with traditional cold calling, we book new-business meetings that are far more likely to turn into deals.",
     addTab: "Add tab",
     cta: "Book a live demo",
-    badge: "Certified LinkedClient Partner",
+    badge: "Built by Hard Call Sales",
   },
 } as const;
 
-export const LinkedClientHero: React.FC = () => {
+export const HardcallAiHero: React.FC = () => {
   const locale = useLocale();
   const t = COPY[locale];
   const workflowPills: WorkflowPill[] = PILL_COPY[locale].map((p) => ({ ...p, icon: PILL_ICONS[p.id] }));
@@ -130,7 +130,7 @@ export const LinkedClientHero: React.FC = () => {
       <div className="absolute right-[-10%] sm:right-[-6%] lg:right-[-2%] xl:right-[1%] top-1/2 -translate-y-1/2 w-[92vw] sm:w-[75vw] lg:w-[60vw] xl:w-[54vw] h-[85vh] max-h-[960px] pointer-events-none select-none z-0">
         <div className="relative w-full h-full">
           <Image
-            src="/images/linkedclient-portal.jpg"
+            src="/images/hardcall-ai-portal.jpg"
             alt={t.portalAlt}
             fill
             priority
@@ -184,7 +184,7 @@ export const LinkedClientHero: React.FC = () => {
                 {/* Active Tab (Tab 2) */}
                 <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-mono bg-[#1C2028] text-white border border-white/[0.1] shadow-inner">
                   <span className="w-2 h-2 rounded-sm bg-[#38BDF8] inline-block" />
-                  <span>LinkedClient v2.4</span>
+                  <span>Hardcall AI</span>
                   <X className="w-3 h-3 text-neutral-400 hover:text-white cursor-pointer ml-1" />
                 </div>
 
@@ -228,7 +228,7 @@ export const LinkedClientHero: React.FC = () => {
             </div>
           </div>
 
-          {/* Action CTAs: Book Demo (Cal.com modal) & Certified Badge */}
+          {/* Action CTAs: Book Demo (Cal.com modal) & Built-by badge */}
           <div className="flex flex-wrap items-center gap-4">
             <button
               type="button"

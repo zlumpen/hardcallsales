@@ -44,13 +44,13 @@ const CARDS: MethodologyCard[] = [
     id: "linkedin",
     number: "02",
     tag: "Nätverk & AI",
-    title: "LinkedIn & LinkedClient",
+    title: "LinkedIn & Hardcall AI",
     shortDesc: "Tillgång till över 100 miljoner beslutsfattare. Vi bygger ert nätverk på autopilot och inleder meningsfulla dialoger.",
     icon: <Globe className="text-[#7851A9]" size={20} />,
     modalDetails: {
       headline: "Bygg ett C-level nätverk samtidigt som du bokar möten",
       description:
-        "Med LinkedClient-integrationen värmer vi upp era prospekts med intelligenta touchpoints innan någon lyfter luren. När ett prospekt visar aktivitet kopplas er seniora mötesbokare in sömlöst.",
+        "Med Hardcall AI-integrationen värmer vi upp era prospekts med intelligenta touchpoints innan någon lyfter luren. När ett prospekt visar aktivitet kopplas er seniora mötesbokare in sömlöst.",
       points: [
         "Direkt access till 100M+ globala beslutsfattare och 444k i Sverige",
         "Profil-uppvärmning och varumärkesbyggande interaktioner",

@@ -21,8 +21,8 @@ export const Footer: React.FC = () => {
           {/* Sitemaps Links in a clean horizontal row */}
           <nav className="flex flex-wrap items-center justify-center gap-6 sm:gap-8">
 
-            <Link href={lh("/linkedclient")} className="text-[#8E8E8E] hover:text-white transition-colors">
-              LinkedClient
+            <Link href={lh("/hardcall-ai")} className="text-[#8E8E8E] hover:text-white transition-colors">
+              Hardcall AI
             </Link>
             <Link href={lh("/case")} className="text-[#8E8E8E] hover:text-white transition-colors">
               {en ? "Cases" : "Case"}

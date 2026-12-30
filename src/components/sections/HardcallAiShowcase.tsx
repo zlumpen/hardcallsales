@@ -51,7 +51,7 @@ const CHAT_SCENARIOS = [
   },
 ];
 
-export const LinkedClientShowcase: React.FC = () => {
+export const HardcallAiShowcase: React.FC = () => {
   const [activeScenario, setActiveScenario] = useState(0);
   const current = CHAT_SCENARIOS[activeScenario];
 
@@ -67,7 +67,7 @@ export const LinkedClientShowcase: React.FC = () => {
             <div className="flex items-center gap-2 mb-4">
               <Badge variant="partner" size="md" className="gap-2">
                 <Bot size={15} className="text-[#7851A9]" />
-                <span>LinkedClient</span>
+                <span>Hardcall AI</span>
               </Badge>
               <Badge variant="purple-soft" size="md">
                 <Sparkles size={12} className="text-[#7851A9] mr-1" />
@@ -77,8 +77,8 @@ export const LinkedClientShowcase: React.FC = () => {
 
             {/* Headline */}
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0F0F0F] leading-tight mb-6">
-              Världens första <br />
-              <span className="text-[#7851A9]">AI-Sales agent</span>
+              Vårt eget system för <br />
+              <span className="text-[#7851A9]">AI-outreach</span>
             </h2>
 
             {/* Swedish Description */}
@@ -86,10 +86,10 @@ export const LinkedClientShowcase: React.FC = () => {
               AI-outreach kombinerat med cold calls i samma motor. Agenten identifierar rätt beslutsfattare och öppnar dörren med kirurgisk precision — sedan tar våra erfarna säljare över samtalet och säkrar mötet i er kalender.
             </p>
 
-            {/* Certified Partner Tag */}
+            {/* Built by Hard Call Sales */}
             <div className="inline-flex items-center gap-2.5 py-2 px-4 rounded-xl bg-[#F0EBF7] border border-[#E0D4ED] text-xs font-semibold text-[#53377A] mb-8">
               <BadgeCheck size={17} className="text-[#7851A9]" />
-              <span>Hard Call Sales är certifierad LinkedClient Partner</span>
+              <span>Hardcall AI är byggt av Hard Call Sales</span>
             </div>
 
             {/* Bullet Points */}
@@ -117,13 +117,13 @@ export const LinkedClientShowcase: React.FC = () => {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
               <Button
-                href="/linkedclient"
+                href="/hardcall-ai"
                 variant="dark"
                 size="md"
                 hasArrow
                 className="bg-[#0A0A0A] hover:bg-black text-white px-6 py-3"
               >
-                Utforska LinkedClient
+                Utforska Hardcall AI
               </Button>
               <Button
                 href="/boka-mote"
@@ -173,7 +173,7 @@ export const LinkedClientShowcase: React.FC = () => {
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="text-sm font-semibold text-white">LinkedClient Agent</span>
+                    <span className="text-sm font-semibold text-white">Hardcall AI Agent</span>
                     <span className="text-[10px] bg-[#7851A9]/30 text-[#B89FE0] px-1.5 py-0.5 rounded font-mono">
                       v2.4
                     </span>

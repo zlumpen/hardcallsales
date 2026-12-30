@@ -19,7 +19,7 @@ export const JOB_OPENINGS: JobOpeningExtended[] = [
     experienceLevel: "1–3 års B2B-erfarenhet",
     compensation: "Fast grundlön + provisionsmodell utan tak",
     description:
-      "Som Senior Mötesbokare hos Hard Call Sales är du i händelsernas centrum. Du bearbetar beslutsfattare (VD, Marknadschefer, Säljchefer, IT-chefer) hos spännande tech- och SaaS-bolag i Norden och internationellt. Du kombinerar smarta AI-signaler från LinkedClient med personlig och förtroendeingivande telefonkontakt.",
+      "Som Senior Mötesbokare hos Hard Call Sales är du i händelsernas centrum. Du bearbetar beslutsfattare (VD, Marknadschefer, Säljchefer, IT-chefer) hos spännande tech- och SaaS-bolag i Norden och internationellt. Du kombinerar smarta AI-signaler från Hardcall AI med personlig och förtroendeingivande telefonkontakt.",
     responsibilities: [
       "Prospektera och kontakta kvalificerade beslutsfattare via telefon och digitala kanaler",
       "Kvalificera leads utifrån kundens specifika ICP (Ideal Customer Profile)",
@@ -39,7 +39,7 @@ export const JOB_OPENINGS: JobOpeningExtended[] = [
       "Valmöjlighet att arbeta från Sliema (Malta) med sol & hav eller vårt centrala Stockholmskontor",
       "Betalt boendestöd och flygbiljetter vid flytt till Malta",
       "Daglig coachning av säljledare med över 10 000 timmars säljerfarenhet",
-      "Tillgång till marknadens vassaste AI-verktyg (LinkedClient)",
+      "Tillgång till marknadens vassaste AI-verktyg (Hardcall AI)",
     ],
   },
   {
@@ -78,16 +78,16 @@ export const JOB_OPENINGS: JobOpeningExtended[] = [
   {
     id: "ai-outreach-specialist",
     slug: "ai-outreach-data-specialist",
-    title: "AI Outreach & Data Specialist / LinkedClient Operator",
+    title: "AI Outreach & Data Specialist / Hardcall AI Operator",
     location: "Sliema, Malta / Remote",
     type: "Heltid",
     department: "Data & Growth",
     experienceLevel: "2+ års Data / Growth / Marketing Ops",
     compensation: "Fast lön + prestationsbonus",
     description:
-      "Är du en data- och techdriven tillväxtspecialist som älskar automatisering, prompt engineering och träffsäker B2B-prospektering? I denna roll driftar, optimerar och utvecklar du sekvenserna i vår autonoma AI-säljagent LinkedClient samt berikar data från 100M+ globala beslutsfattare.",
+      "Är du en data- och techdriven tillväxtspecialist som älskar automatisering, prompt engineering och träffsäker B2B-prospektering? I denna roll driftar, optimerar och utvecklar du sekvenserna i vår autonoma AI-säljagent Hardcall AI samt berikar data från 100M+ globala beslutsfattare.",
     responsibilities: [
-      "Konfigurera, övervaka och optimera outreach-sekvenser i LinkedClient och e-postmotorer",
+      "Konfigurera, övervaka och optimera outreach-sekvenser i Hardcall AI och e-postmotorer",
       "Bygga hyperspecifika målgruppslistor (ICP) med hjälp av Apollo, Sales Navigator och interna databaser",
       "A/B-testa meddelandecopy, ämnesrader och köpsignaler för att maximera svars- och konverteringsfrekvens",
       "Säkra teknisk domänhälsa, SPF/DKIM/DMARC-inställningar och inbox deliverability (99%+)",
@@ -123,7 +123,7 @@ export const CULTURE_PILLARS = [
     title: "Människa + Maskin",
     subtitle: "Världsledande AI som din hävstång",
     description:
-      "Du behöver inte sitta och leta telefonnummer manuellt. Vår AI-säljagent LinkedClient öppnar dörrarna och bygger intresset — du kliver in med din personlighet och stänger mötet.",
+      "Du behöver inte sitta och leta telefonnummer manuellt. Vår AI-säljagent Hardcall AI öppnar dörrarna och bygger intresset — du kliver in med din personlighet och stänger mötet.",
   },
   {
     number: "03",
@@ -162,7 +162,7 @@ export const BENEFITS_LIST = [
   },
   {
     icon: "Sparkles",
-    title: "Certifiering i LinkedClient AI",
+    title: "Utbildning i Hardcall AI",
     description:
       "Lär dig bemästra marknadens modernaste AI-verktyg för outreach och B2B data, en kompetens som framtidssäkrar din karriär.",
   },

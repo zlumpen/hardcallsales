@@ -6,7 +6,7 @@ import { AboutView } from "@/views/AboutView";
 export const metadata: Metadata = {
   title: "Om Oss & Teamet — Människorna bakom samtalen",
   description:
-    "Lär känna Hard Call Sales. Vi kombinerar världsledande AI-teknologi och LinkedClient med seniora B2B-säljare från våra hubbar i Stockholm och Sliema, Malta.",
+    "Lär känna Hard Call Sales. Vi kombinerar världsledande AI-teknologi och Hardcall AI med seniora B2B-säljare från våra hubbar i Stockholm och Sliema, Malta.",
   openGraph: {
     images: OG_IMAGES,
     title: "Om Oss — Hard Call Sales",

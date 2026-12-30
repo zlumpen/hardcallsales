@@ -27,9 +27,9 @@ export const FAQS: FaqItem[] = [
     category: "Pilotmodellen",
   },
   {
-    question: "Vad är LinkedClient och hur samverkar det med era säljare?",
+    question: "Vad är Hardcall AI och hur samverkar det med era säljare?",
     answer:
-      "LinkedClient är en banbrytande AI-Sales agent som analyserar profiler, köpsignaler och skickar personaliserade sekvenser via LinkedIn och mejl. När agenten öppnar en dialog tar våra seniora säljare vid via telefon för att kvalificera och boka mötet i er kalender.",
+      "Hardcall AI är vårt eget system för AI-outreach som analyserar profiler, köpsignaler och skickar personaliserade sekvenser via LinkedIn och mejl. När agenten öppnar en dialog tar våra seniora säljare vid via telefon för att kvalificera och boka mötet i er kalender.",
     category: "Tjänster",
   },
   {
@@ -79,9 +79,9 @@ export const FAQS_EN: FaqItem[] = [
     category: "Pilotmodellen",
   },
   {
-    question: "What is LinkedClient and how does it work with your sales reps?",
+    question: "What is Hardcall AI and how does it work with your sales reps?",
     answer:
-      "LinkedClient is a groundbreaking AI sales agent that analyzes profiles and buying signals and sends personalized sequences via LinkedIn and email. Once the agent opens a conversation, our senior sales reps take over by phone to qualify and book the meeting in your calendar.",
+      "Hardcall AI is our own AI outreach system that analyzes profiles and buying signals and sends personalized sequences via LinkedIn and email. Once the agent opens a conversation, our senior sales reps take over by phone to qualify and book the meeting in your calendar.",
     category: "Tjänster",
   },
   {

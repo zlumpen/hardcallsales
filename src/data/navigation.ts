@@ -3,7 +3,7 @@ import type { Locale } from "@/i18n/config";
 
 export const MAIN_NAV_ITEMS: NavItem[] = [
   { label: "Start", href: "/" },
-  { label: "LinkedClient", href: "/linkedclient", badge: "AI" },
+  { label: "Hardcall AI", href: "/hardcall-ai", badge: "AI" },
   { label: "Case", href: "/case" },
   { label: "Ledning", href: "/ledning" },
   { label: "Jobba hos oss", href: "/jobba-hos-oss" },
@@ -21,7 +21,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
     links: [
       { label: "Startsida", href: "/" },
       { label: "Tjänster", href: "/tjanster" },
-      { label: "LinkedClient AI", href: "/linkedclient" },
+      { label: "Hardcall AI", href: "/hardcall-ai" },
       { label: "Case", href: "/case" },
       { label: "Om oss", href: "/om" },
       { label: "Jobba hos oss", href: "/jobba-hos-oss" },
@@ -68,7 +68,7 @@ export const COMPANY_INFO = {
 // Länkarna anges med svenska sökvägar; komponenterna översätter dem med localizeHref().
 export const MAIN_NAV_ITEMS_EN: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "LinkedClient", href: "/linkedclient", badge: "AI" },
+  { label: "Hardcall AI", href: "/hardcall-ai", badge: "AI" },
   { label: "Cases", href: "/case" },
   { label: "Leadership", href: "/ledning" },
   { label: "Careers", href: "/jobba-hos-oss" },

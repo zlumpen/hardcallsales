@@ -141,7 +141,7 @@ const COPY = {
   sv: {
     badge: "Autonomt nätverksbyggande & mötesbokning",
     heading: "Bygg ett nätverk av 15 000–30 000 relevanta beslutsfattare",
-    introPre: "LinkedClient bygger ditt nätverk successivt med ",
+    introPre: "Hardcall AI bygger ditt nätverk successivt med ",
     introStrong: "500–1 000 nya relevanta kontakter i månaden",
     introPost: ". På 2–3 år har ni en egen affärstillgång på 15 000–30 000 kvalificerade B2B-relationer. Du skräddarsyr alla interaktioner och kontaktpunkter helt efter era egna affärsmål.",
     stat1Value: "+500–1 000",
@@ -162,7 +162,7 @@ const COPY = {
   en: {
     badge: "Autonomous network building & appointment setting",
     heading: "Build a network of 15,000–30,000 relevant decision-makers",
-    introPre: "LinkedClient grows your network steadily with ",
+    introPre: "Hardcall AI grows your network steadily with ",
     introStrong: "500–1,000 new relevant connections per month",
     introPost: ". Within 2–3 years you own a business asset of 15,000–30,000 qualified B2B relationships. Every interaction and touchpoint is tailored entirely to your own business goals.",
     stat1Value: "+500–1,000",
@@ -182,7 +182,7 @@ const COPY = {
   },
 } as const;
 
-export const LinkedClientPlaygroundSection: React.FC = () => {
+export const HardcallAiPlaygroundSection: React.FC = () => {
   const locale = useLocale();
   const t = COPY[locale];
   const scenarios: Scenario[] = SCENARIOS[locale].map((sc) => ({ ...sc, icon: SCENARIO_ICONS[sc.id] }));

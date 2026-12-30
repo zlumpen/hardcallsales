@@ -78,13 +78,13 @@ export const Header: React.FC = () => {
             <span className="text-white/15 select-none font-normal">|</span>
 
             <Link
-              href={lh("/linkedclient")}
+              href={lh("/hardcall-ai")}
               className={cn(
                 "transition-colors duration-200 flex items-center gap-1.5",
-                isOn("/linkedclient") ? "text-white" : "hover:text-white"
+                isOn("/hardcall-ai") ? "text-white" : "hover:text-white"
               )}
             >
-              <span>LinkedClient</span>
+              <span>Hardcall AI</span>
               <span className="text-[9px] uppercase font-bold py-0.5 px-1.5 bg-[#7851A9] text-white rounded-[4px] leading-tight">
                 AI
               </span>
@@ -132,12 +132,12 @@ export const Header: React.FC = () => {
             <LanguageSwitch className="mr-1 sm:mr-2" />
             <div className="hidden sm:inline-flex items-center gap-2">
               <Button
-                href={lh("/linkedclient")}
+                href={lh("/hardcall-ai")}
                 variant="outline"
                 size="sm"
                 className="hidden md:inline-flex"
               >
-                LinkedClient
+                Hardcall AI
               </Button>
               <Button
                 href={lh(PRIMARY_CTA.href)}

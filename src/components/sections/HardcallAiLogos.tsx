@@ -35,7 +35,7 @@ const partnerLogos: PartnerLogo[] = [
   { name: "Allt om Juridik", src: "/images/logos/logo-allt-om-juridik.svg", width: 150, height: 38 },
 ];
 
-export const LinkedClientLogos: React.FC = () => {
+export const HardcallAiLogos: React.FC = () => {
   const t = COPY[useLocale()];
   return (
     <section className="w-full bg-[#000000] border-t border-white/[0.08] py-14 sm:py-16 relative z-10">

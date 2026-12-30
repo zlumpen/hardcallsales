@@ -72,7 +72,7 @@ interface FormErrors {
 const ROLE_OPTIONS = [
   "Senior B2B Mötesbokare / SDR (Stockholm / Malta)",
   "Account Executive / Senior Säljare (Stockholm)",
-  "AI Outreach & Data Specialist / LinkedClient Operator (Malta / Remote)",
+  "AI Outreach & Data Specialist / Hardcall AI Operator (Malta / Remote)",
   "Spontanansökan — Sälj & Outreach",
   "Spontanansökan — Data & Tech",
 ];

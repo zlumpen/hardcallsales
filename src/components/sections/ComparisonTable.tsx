@@ -49,7 +49,7 @@ const COMPARISON_DATA_SV: ComparisonRow[] = [
     inHouseIsNegative: true,
     hcsTitle: "Allt ingår i samarbetet",
     hcsDesc:
-      "Full tillgång till vår globala databas med 100M+ beslutsfattare, LinkedClient AI-agent, uppvärmda domäner och avancerad CRM-synk.",
+      "Full tillgång till vår globala databas med 100M+ beslutsfattare, Hardcall AI-agent, uppvärmda domäner och avancerad CRM-synk.",
     hcsHighlight: "0 kr i extra programvarulicenser",
   },
   {
@@ -118,7 +118,7 @@ const COMPARISON_DATA_EN: ComparisonRow[] = [
     inHouseIsNegative: true,
     hcsTitle: "Everything included",
     hcsDesc:
-      "Full access to our global database of 100M+ decision-makers, the LinkedClient AI agent, warmed-up domains and advanced CRM sync.",
+      "Full access to our global database of 100M+ decision-makers, the Hardcall AI agent, warmed-up domains and advanced CRM sync.",
     hcsHighlight: "0 kr in extra software licenses",
   },
   {
@@ -172,7 +172,7 @@ const COPY = {
     summaryTitle: "Genom HCS sparar ni 60 %+ av uppstartskostnaden och eliminerar 100 % av rekryteringsrisken.",
     summaryText: "Ni får en komplett säljrigg med 100M+ databas, AI-outreach och seniora mötesbokare klara att leverera möten inom 10 dagar.",
     ctaPrimary: "Boka strategisamtal",
-    ctaSecondary: "Läs om LinkedClient AI",
+    ctaSecondary: "Läs om Hardcall AI",
   },
   en: {
     badge: "Financial Comparison",
@@ -184,7 +184,7 @@ const COPY = {
     summaryTitle: "With HCS you save 60%+ of the startup cost and eliminate 100% of the recruitment risk.",
     summaryText: "You get a complete sales engine with a 100M+ database, AI outreach and senior appointment setters ready to deliver meetings within 10 days.",
     ctaPrimary: "Book a strategy call",
-    ctaSecondary: "Read about LinkedClient AI",
+    ctaSecondary: "Read about Hardcall AI",
   },
 } as const;
 
@@ -307,7 +307,7 @@ export const ComparisonTable: React.FC = () => {
               {t.ctaPrimary}
             </Button>
             <Button
-              href={lh("/linkedclient")}
+              href={lh("/hardcall-ai")}
               variant="secondary"
               size="md"
               fullWidth

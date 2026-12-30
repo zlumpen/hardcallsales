@@ -20,7 +20,7 @@ if (fs.existsSync(bookingFormPath)) {
   const INTEREST_OPTIONS = [
     { id: 'motesbokning', label: 'Mötesbokning B2B' },
     { id: 'fullstack', label: 'Fullstack Säljteam' },
-    { id: 'linkedclient', label: 'LinkedClient AI-Agent' },
+    { id: 'hardcall-ai', label: 'Hardcall AI-Agent' },
     { id: 'pilotstart', label: 'Pilotstart (3 mån)' },
     { id: 'ovrigt', label: 'Övrigt / Rådgivning' },
   ];
@@ -35,17 +35,17 @@ if (fs.existsSync(bookingFormPath)) {
     return match ? match.id : 'motesbokning';
   };
 
-  const resultForLinkedClient = getInitialInterest('linkedclient');
+  const resultForHardcallAi = getInitialInterest('hardcall-ai');
   const resultForFullstack = getInitialInterest('fullstack');
   const resultForEmpty = getInitialInterest('');
 
-  console.log(`  Initial render with ?service=linkedclient: selected interest = "${resultForLinkedClient}"`);
+  console.log(`  Initial render with ?service=hardcall-ai: selected interest = "${resultForHardcallAi}"`);
   console.log(`  Initial render with ?service=fullstack: selected interest = "${resultForFullstack}"`);
   console.log(`  Initial render with default (empty): selected interest = "${resultForEmpty}"`);
   console.log(`  BookingForm code verification: getInitialInterest used in initial state: ${hasGetInitialInterest}, prop sync handling: ${hasPropSync}`);
 
-  if (resultForLinkedClient === 'linkedclient' && resultForFullstack === 'fullstack' && resultForEmpty === 'motesbokning' && hasGetInitialInterest && hasPropSync) {
-    console.log(`  [PASS] BookingForm properly pre-selects 'linkedclient'`);
+  if (resultForHardcallAi === 'hardcall-ai' && resultForFullstack === 'fullstack' && resultForEmpty === 'motesbokning' && hasGetInitialInterest && hasPropSync) {
+    console.log(`  [PASS] BookingForm properly pre-selects 'hardcall-ai'`);
   } else {
     console.log(`  [FAIL/BUG DETECTED] BookingForm failed pre-selection test!`);
   }

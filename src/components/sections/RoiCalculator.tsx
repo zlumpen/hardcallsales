@@ -17,7 +17,7 @@ export const RoiCalculator: React.FC = () => {
   const [closeRate, setCloseRate] = useState<number>(20);
 
   // Dynamic calculations
-  // LinkedClient conservatively delivers ~12 extra qualified meetings per rep per month (min 15 total)
+  // Hardcall AI conservatively delivers ~12 extra qualified meetings per rep per month (min 15 total)
   const additionalMeetingsPerMonth = Math.max(15, Math.round(teamSize * 12));
   const newTotalMeetings = teamSize * currentMeetings + additionalMeetingsPerMonth;
   const newMonthlyPipeline = additionalMeetingsPerMonth * dealSize;
@@ -54,7 +54,7 @@ export const RoiCalculator: React.FC = () => {
             <span>Interaktiv ROI-Kalkylator</span>
           </Badge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white mb-4">
-            Beräkna effekten av LinkedClient för ert team
+            Beräkna effekten av Hardcall AI för ert team
           </h2>
           <p className="text-base sm:text-lg text-[#A8A8A8] font-normal leading-relaxed">
             Dra i reglagen för att simulera hur många extra kvalificerade möten, hur mycket ny pipeline och vilket ROI ni kan förvänta er.
@@ -240,7 +240,7 @@ export const RoiCalculator: React.FC = () => {
             {/* Direct Booking CTA */}
             <div className="pt-4 border-t border-white/10">
               <Button
-                href={`/boka-mote?service=linkedclient&teamSize=${teamSize}&dealSize=${dealSize}`}
+                href={`/boka-mote?service=hardcall-ai&teamSize=${teamSize}&dealSize=${dealSize}`}
                 variant="primary"
                 size="lg"
                 hasArrow

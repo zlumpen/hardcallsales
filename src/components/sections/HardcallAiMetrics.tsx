@@ -38,7 +38,7 @@ const METRICS_ITEMS = [
   },
 ];
 
-export const LinkedClientMetrics: React.FC = () => {
+export const HardcallAiMetrics: React.FC = () => {
   return (
     <section className="w-full bg-[#0A0A0A] text-white py-20 sm:py-28 border-b border-[#2B2B2B] relative">
       {/* Background glow */}
@@ -57,7 +57,7 @@ export const LinkedClientMetrics: React.FC = () => {
             Siffrorna bakom AI-motorn
           </h2>
           <p className="text-base sm:text-lg text-[#A8A8A8] leading-relaxed">
-            LinkedClient levererar mätbar effektivitet och eliminerar de flaskhalsar som traditionellt bromsar B2B-bolags försäljning.
+            Hardcall AI levererar mätbar effektivitet och eliminerar de flaskhalsar som traditionellt bromsar B2B-bolags försäljning.
           </p>
         </div>
 

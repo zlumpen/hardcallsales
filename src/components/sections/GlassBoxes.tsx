@@ -23,13 +23,13 @@ export const GlassBoxes: React.FC = () => {
               <Bot size={18} />
             </div>
             <span className="text-base sm:text-lg font-medium tracking-tight text-white">
-              LinkedClient
+              Hardcall AI
             </span>
           </div>
 
           <div className="max-w-md md:text-right">
             <h3 className="text-base sm:text-lg font-semibold text-white leading-snug">
-              Världens första AI-Sales agent.
+              Vårt eget system för AI-outreach.
             </h3>
             <p className="text-sm text-[#8E8E8E] leading-relaxed mt-1">
               AI-outreach kombinerat med cold calls, <br className="hidden sm:inline" />
@@ -93,7 +93,7 @@ export const GlassBoxes: React.FC = () => {
             </div>
           </div>
 
-          {/* Card 3: Certifierad partner */}
+          {/* Card 3: Integrationer */}
           <div className="rounded-3xl bg-white/[0.04] backdrop-blur-xl border border-white/10 p-8 sm:p-9 flex flex-col justify-between min-h-[460px] hover:border-white/20 transition-all">
             <div>
               <div className="flex items-center gap-2 text-xs text-white/60 mb-10">
@@ -111,7 +111,7 @@ export const GlassBoxes: React.FC = () => {
 
             <div>
               <h4 className="text-2xl font-normal text-white tracking-tight mb-2.5">
-                Certifierad partner
+                Kalender och CRM
               </h4>
               <p className="text-sm text-white/60 leading-relaxed">
                 Kalender- och CRM-integrering så mötet landar där du redan jobbar.

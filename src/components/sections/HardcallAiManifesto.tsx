@@ -8,17 +8,17 @@ const COPY = {
     l1: "Köpare vill förstå värdet innan de pratar med en säljare.",
     l2: "Säljare vill att varje samtal ska starta med ett varmt intresse.",
     l3: "Traditionell kallprospektering saktar ner båda parter.",
-    l4: "LinkedClient förändrar detta.",
+    l4: "Hardcall AI förändrar detta.",
   },
   en: {
     l1: "Buyers want to understand the value before they talk to a sales rep.",
     l2: "Sales reps want every call to start with genuine, warm interest.",
     l3: "Traditional cold prospecting slows both sides down.",
-    l4: "LinkedClient changes that.",
+    l4: "Hardcall AI changes that.",
   },
 } as const;
 
-export const LinkedClientManifesto: React.FC = () => {
+export const HardcallAiManifesto: React.FC = () => {
   const t = COPY[useLocale()];
   return (
     <section className="w-full bg-[#000000] text-white py-28 sm:py-36 lg:py-44 relative z-10 overflow-hidden">
