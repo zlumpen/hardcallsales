@@ -49,7 +49,7 @@ const LEADERS_DATA_SV: Record<string, LeaderData> = {
       "Jag har jobbat med försäljning i hela mitt vuxna liv. De sista åren innan vi drog igång Hard Call Sales jobbade jag på ett av Sveriges största mötesbokningsföretag – och efter att ha toppat intäktslistan varje månad i över ett år kände jag att det var dags att bygga något eget.",
       "Tillsammans med Joakim startade jag Hard Call Sales i januari 2017, efter att vi flyttat till Malta och hyrt en av landets största villor som kontor. Ambitionen var enkel: att skapa ett säljbolag med högre kvalitet, mer affärsfokus – och roligare kultur.",
       "Sedan dess har vi bokat tiotusentals möten, representerat världsledande bolag och hjälpt allt från snabbväxande tech-startups till världsledande företag att nå rätt beslutsfattare.",
-      "Idag kombinerar vi klassisk mötesbokning med smart AI-prospektering genom bland annat vår partner LinkedClient – och fortsätter utveckla vår modell dagligen. När jag inte jobbar tränar jag thaiboxning, gymmar eller umgås med familjen.",
+      "Idag kombinerar vi klassisk mötesbokning med smart AI-prospektering – och fortsätter utveckla vår modell dagligen. När jag inte jobbar tränar jag thaiboxning, gymmar eller umgås med familjen.",
     ],
     specialty: ["Outbound B2B Metodik", "AI-Prospektering & LinkedIn", "Skalning av Säljkår"],
     meetingCta: {
@@ -154,7 +154,7 @@ const LEADERS_DATA_EN: Record<string, LeaderData> = {
       "I've worked in sales my entire adult life. In the last few years before we launched Hard Call Sales, I worked at one of Sweden's largest appointment-setting companies – and after topping the revenue list every month for over a year, I felt it was time to build something of my own.",
       "Together with Joakim, I started Hard Call Sales in January 2017, after we had moved to Malta and rented one of the country's largest villas as our office. The ambition was simple: to create a sales company with higher quality, a stronger business focus – and a more fun culture.",
       "Since then we've booked tens of thousands of meetings, represented world-leading companies and helped everyone from fast-growing tech startups to world-leading enterprises reach the right decision-makers.",
-      "Today we combine classic appointment setting with smart AI prospecting through, among others, our partner LinkedClient – and we keep developing our model every day. When I'm not working, I train Muay Thai, hit the gym or spend time with my family.",
+      "Today we combine classic appointment setting with smart AI prospecting – and we keep developing our model every day. When I'm not working, I train Muay Thai, hit the gym or spend time with my family.",
     ],
     specialty: ["Outbound B2B Methodology", "AI Prospecting & LinkedIn", "Scaling Sales Teams"],
     meetingCta: {

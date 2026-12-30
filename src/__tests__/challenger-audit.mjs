@@ -20,7 +20,6 @@ const results = {
 const expectedRoutes = [
   '/',
   '/tjanster',
-  '/linkedclient',
   '/kunder',
   '/om',
   '/jobba-hos-oss',

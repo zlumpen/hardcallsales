@@ -78,28 +78,13 @@ export const Header: React.FC = () => {
             <span className="text-white/15 select-none font-normal">|</span>
 
             <Link
-              href={lh("/linkedclient")}
-              className={cn(
-                "transition-colors duration-200 flex items-center gap-1.5",
-                isOn("/linkedclient") ? "text-white" : "hover:text-white"
-              )}
-            >
-              <span>LinkedClient</span>
-              <span className="text-[9px] uppercase font-bold py-0.5 px-1.5 bg-[#7851A9] text-white rounded-[4px] leading-tight">
-                AI
-              </span>
-            </Link>
-
-            <span className="text-white/15 select-none font-normal">|</span>
-
-            <Link
               href={lh("/case")}
               className={cn(
                 "transition-colors duration-200",
                 isUnder("/case") ? "text-white" : "hover:text-white"
               )}
             >
-              {NAV[2].label}
+              {NAV[1].label}
             </Link>
 
             <span className="text-white/15 select-none font-normal">|</span>
@@ -111,7 +96,7 @@ export const Header: React.FC = () => {
                 isUnder("/ledning") ? "text-white" : "hover:text-white"
               )}
             >
-              {NAV[3].label}
+              {NAV[2].label}
             </Link>
 
             <span className="text-white/15 select-none font-normal">|</span>
@@ -123,7 +108,7 @@ export const Header: React.FC = () => {
                 isOn("/jobba-hos-oss") ? "text-white" : "hover:text-white"
               )}
             >
-              {NAV[4].label}
+              {NAV[3].label}
             </Link>
           </nav>
 
@@ -131,14 +116,6 @@ export const Header: React.FC = () => {
           <div className="flex items-center gap-2.5 sm:gap-3">
             <LanguageSwitch className="mr-1 sm:mr-2" />
             <div className="hidden sm:inline-flex items-center gap-2">
-              <Button
-                href={lh("/linkedclient")}
-                variant="outline"
-                size="sm"
-                className="hidden md:inline-flex"
-              >
-                LinkedClient
-              </Button>
               <Button
                 href={lh(PRIMARY_CTA.href)}
                 variant="primary"

@@ -88,7 +88,7 @@ const SCENARIOS: Scenario[] = [
           "[08:32:00] Validering genomförd: Redo för automatiserad kontakt.",
         ],
         takeaway:
-          "LinkedClient söker inte slumpmässigt — agenten agerar på skarpa affärshändelser och verifierad efterfrågan.",
+          "AI-agenten söker inte slumpmässigt — agenten agerar på skarpa affärshändelser och verifierad efterfrågan.",
       },
       {
         id: 2,
@@ -154,7 +154,7 @@ const SCENARIOS: Scenario[] = [
           "[10:07:15] Svar genererat baserat på HCS Pilotvillkor & kvalitetsprotokoll.",
         ],
         takeaway:
-          "LinkedClient förstår nyanser i svaren och bemöter komplexa frågor med exakta fakta och trygghet.",
+          "AI-agenten förstår nyanser i svaren och bemöter komplexa frågor med exakta fakta och trygghet.",
       },
       {
         id: 4,
@@ -382,7 +382,7 @@ export const AiOutreachSimulator: React.FC = () => {
             <span>Interaktiv Simulering</span>
           </Badge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white mb-4">
-            Se hur LinkedClient arbetar i realtid
+            Se hur AI-agenten arbetar i realtid
           </h2>
           <p className="text-base sm:text-lg text-[#A8A8A8] font-normal leading-relaxed">
             Följ AI-agentens arbetsgång steg för steg — från detektering av köpsignal och personaliserad outreach till invändningshantering och bokat möte.
@@ -568,7 +568,7 @@ export const AiOutreachSimulator: React.FC = () => {
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="text-sm font-bold text-white">LinkedClient Outreach</span>
+                      <span className="text-sm font-bold text-white">AI Outreach</span>
                       <span className="text-[10px] bg-[#7851A9]/30 text-[#B89FE0] px-1.5 py-0.5 rounded font-mono">
                         Aktiv dialog
                       </span>
@@ -611,7 +611,7 @@ export const AiOutreachSimulator: React.FC = () => {
                       <div key={mIdx} className="flex flex-col items-start max-w-[92%]">
                         <div className="flex items-center gap-1.5 mb-1 text-[11px] text-[#A8A8A8]">
                           <Bot size={12} className="text-[#7851A9]" />
-                          <span className="font-semibold text-white">LinkedClient Agent</span>
+                          <span className="font-semibold text-white">AI-agent</span>
                           <span className="text-[#6E6E6E]">· {msg.time}</span>
                         </div>
                         <div className="rounded-2xl rounded-tl-sm bg-white/10 border border-white/15 p-4 text-xs sm:text-sm leading-relaxed text-[#EDEDED] shadow-sm">
@@ -673,12 +673,12 @@ export const AiOutreachSimulator: React.FC = () => {
                   </Button>
                 ) : (
                   <Button
-                    href="/boka-mote?service=linkedclient"
+                    href="/boka-mote?service=ai-outreach"
                     variant="primary"
                     size="md"
                     hasArrow
                   >
-                    Boka demo med LinkedClient
+                    Boka demo
                   </Button>
                 )}
               </div>

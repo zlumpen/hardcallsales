@@ -4,6 +4,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/linkedclient",
+        destination: "/tjanster",
+        permanent: true,
+      },
+      {
+        source: "/en/linkedclient",
+        destination: "/en/services",
+        permanent: true,
+      },
+      {
         source: "/kontakt",
         destination: "/boka-mote",
         permanent: true,

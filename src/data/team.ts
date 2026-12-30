@@ -26,7 +26,7 @@ export const TEAM_ROLES: TeamMember[] = [
     roleTitle: "Data, AI & Konvertering",
     cardKicker: "03 Roll",
     description:
-      "Följer show rate, svarsfrekvens och konvertering i realtid, samt optimerar LinkedClient-sekvenser och målgrupper löpande.",
+      "Följer show rate, svarsfrekvens och konvertering i realtid, samt optimerar outreach-sekvenser och målgrupper löpande.",
     hub: "Stockholm",
   },
 ];
@@ -66,7 +66,7 @@ export const CORE_VALUES = [
       "AI identifierar köpsignaler och öppnar dörren med kirurgisk precision. Men när samtalet ska tas är det en erfaren säljare med djup affärsförståelse som skapar förtroendet.",
     icon: "Cpu",
     bulletPoints: [
-      "LinkedClient AI-agent för storskalig målgruppsanalys",
+      "AI-agent för storskalig målgruppsanalys",
       "Säljare med i snitt över 10 000 timmar i telefonen",
       "Realtidsoptimering av samtalsmanus och sekvenser",
     ],
@@ -119,9 +119,9 @@ export const LEADERSHIP_TEAM: TeamMember[] = [
     roleTitle: "Head of AI & Growth Architecture",
     cardKicker: "AI & Tech",
     description:
-      "Leder implementeringen av LinkedClient AI-agenten, databerikning, CRM-integrationer och multikanalssekvenser över 100M+ beslutsfattare.",
+      "Leder implementeringen av AI-agenten, databerikning, CRM-integrationer och multikanalssekvenser över 100M+ beslutsfattare.",
     bio: "Sara har en bakgrund inom RevOps och data engineering för internationella SaaS-bolag och säkrar att varje kampanj bygger på verifierade köpsignaler.",
-    expertise: ["LinkedClient AI", "Data Enrichment", "HubSpot/Salesforce Sync"],
+    expertise: ["AI Outreach", "Data Enrichment", "HubSpot/Salesforce Sync"],
     hub: "Stockholm",
     linkedinUrl: "https://www.linkedin.com/company/hard-call-sales",
     isLeadership: true,
@@ -191,12 +191,12 @@ export const COMPANY_STORY = {
   paragraphs: [
     "Under 2010-talet dominerades branschen av antingen trötta kalla samtal med generiska manus, eller automatiserad mass-spam som förstörde varumärken. Vi såg att det saknades en aktör som kunde kombinera den kirurgiska precisionen i modern data med erfarna säljare som faktiskt behärskar komplexa B2B-samtal.",
     "Genom att etablera vårt strategiska nav i Stockholm och vårt operativa säljnav i Sliema på Malta skapade vi en unik hybridmodell: extremt motiverade, erfarna säljare som ringer på varma signaler framtagna av avancerad AI och datamodellering.",
-    "Idag är vi certifierad partner till LinkedClient och har hjälpt över 13 ledande tech- och industribolag att generera mer än 20 MSEK i bevisat pipelinevärde. Vårt löfte förblir detsamma: Siffror före adjektiv, 100 % transparens och möten som faktiskt stänger.",
+    "Idag har vi hjälpt över 13 ledande tech- och industribolag att generera mer än 20 MSEK i bevisat pipelinevärde. Vårt löfte förblir detsamma: Siffror före adjektiv, 100 % transparens och möten som faktiskt stänger.",
   ],
   milestones: [
     { year: "Start", title: "Grundandet & 10 000-timmarsregeln", desc: "HCS grundas med fokus på högkvalitativ B2B-mötesbokning för IT-sektorn." },
     { year: "Expansion", title: "Malta Hub i Sliema", desc: "Etablering av vårt operativa säljcenter med Medelhavsutsikt och högpresterande säljare." },
-    { year: "Innovation", title: "LinkedClient AI-partnerskap", desc: "Certifiering och integrering av världens första AI-sales agent tillsammans med kalla samtal." },
+    { year: "Innovation", title: "AI-outreach", desc: "AI-driven outreach kombinerad med kalla samtal." },
     { year: "Idag", title: ">20 MSEK i genererad pipeline", desc: "13+ aktiva techkunder, 100+ stängda affärer och 98 % nöjda pilotpartners." },
   ],
 };
@@ -213,7 +213,7 @@ export const JOB_OPENINGS: JobOpening[] = [
       "Kontakta och boka kvalificerade möten med C-level beslutsfattare via telefon och LinkedIn",
       "Kommunicera värdeerbjudanden för ledande tech- och SaaS-kunder",
       "Dokumentera aktivitet och insikter i CRM-system",
-      "Samarbeta tätt med teamets analys- och LinkedClient-specialister",
+      "Samarbeta tätt med teamets analys- och AI-specialister",
     ],
     qualifications: [
       "Minst 1–2 års erfarenhet av B2B-försäljning eller mötesbokning",
@@ -248,15 +248,15 @@ export const JOB_OPENINGS: JobOpening[] = [
     location: "Stockholm / Malta / Remote",
     type: "Heltid",
     description:
-      "Ansvara för målgruppssegmentering, LinkedClient AI-sekvenser och konverteringsoptimering över alla våra kundkampanjer.",
+      "Ansvara för målgruppssegmentering, AI-sekvenser och konverteringsoptimering över alla våra kundkampanjer.",
     responsibilities: [
-      "Konfigurera och optimera LinkedClient AI-agenter och outreach-sekvenser",
+      "Konfigurera och optimera AI-agenter och outreach-sekvenser",
       "Segmentera och rika målgruppsdata mot ICP med verktyg som Apollo, Clay och LinkedIn",
       "A/B-testa copy och svarsmönster för att maximera möteskonvertering",
       "Sätta upp tekniska CRM-integrationer och kalendersynk",
     ],
     qualifications: [
-      "Erfarenhet av outbound tooling (Smartlead, Instantly, Apollo, Clay eller LinkedClient)",
+      "Erfarenhet av outbound tooling (Smartlead, Instantly, Apollo eller Clay)",
       "God förståelse för e-postleverabilitet (SPF, DKIM, DMARC) och domänstrategier",
       "Analytisk förmåga att tolka konverteringsdata och dra träffsäkra slutsatser",
       "Stort intresse för AI-drivna säljverktyg",
@@ -303,7 +303,7 @@ export const CORE_VALUES_EN: typeof CORE_VALUES = [
       "AI identifies buying signals and opens the door with surgical precision. But when it's time for the conversation, an experienced sales rep with deep business understanding builds the trust.",
     icon: "Cpu",
     bulletPoints: [
-      "LinkedClient AI agent for large-scale audience analysis",
+      "AI agent for large-scale audience analysis",
       "Sales reps with an average of 10,000+ hours on the phone",
       "Real-time optimization of call scripts and sequences",
     ],
@@ -356,9 +356,9 @@ export const LEADERSHIP_TEAM_EN: TeamMember[] = [
     roleTitle: "Head of AI & Growth Architecture",
     cardKicker: "AI & Tech",
     description:
-      "Leads the implementation of the LinkedClient AI agent, data enrichment, CRM integrations and multichannel sequences across 100M+ decision-makers.",
+      "Leads the implementation of the AI agent, data enrichment, CRM integrations and multichannel sequences across 100M+ decision-makers.",
     bio: "Sara has a background in RevOps and data engineering for international SaaS companies and ensures every campaign is built on verified buying signals.",
-    expertise: ["LinkedClient AI", "Data Enrichment", "HubSpot/Salesforce Sync"],
+    expertise: ["AI Outreach", "Data Enrichment", "HubSpot/Salesforce Sync"],
     hub: "Stockholm",
     linkedinUrl: "https://www.linkedin.com/company/hard-call-sales",
     isLeadership: true,
@@ -428,12 +428,12 @@ export const COMPANY_STORY_EN: typeof COMPANY_STORY = {
   paragraphs: [
     "In the 2010s, the industry was dominated either by tired cold calling with generic scripts or by automated mass spam that damaged brands. We saw that no one was combining the surgical precision of modern data with experienced sales reps who actually master complex B2B conversations.",
     "By establishing our strategic hub in Stockholm and our operational sales hub in Sliema, Malta, we created a unique hybrid model: highly motivated, experienced sales reps calling on warm signals surfaced by advanced AI and data modeling.",
-    "Today we are a certified LinkedClient partner and have helped more than 13 leading tech and industrial companies generate over SEK 20M in proven pipeline value. Our promise remains the same: numbers before adjectives, 100% transparency and meetings that actually close.",
+    "Today we have helped more than 13 leading tech and industrial companies generate over SEK 20M in proven pipeline value. Our promise remains the same: numbers before adjectives, 100% transparency and meetings that actually close.",
   ],
   milestones: [
     { year: "Start", title: "Founding & the 10,000-hour rule", desc: "HCS is founded with a focus on high-quality B2B appointment setting for the IT sector." },
     { year: "Expansion", title: "Malta Hub in Sliema", desc: "We open our operational sales center with Mediterranean views and high-performing sales reps." },
-    { year: "Innovation", title: "LinkedClient AI partnership", desc: "Certification and integration of the world's first AI sales agent alongside cold calling." },
+    { year: "Innovation", title: "AI outreach", desc: "AI-driven outreach combined with cold calling." },
     { year: "Today", title: ">SEK 20M in generated pipeline", desc: "13+ active tech clients, 100+ closed deals and 98% satisfied pilot partners." },
   ],
 };

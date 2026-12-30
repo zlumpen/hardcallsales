@@ -73,12 +73,12 @@ export const Hero: React.FC = () => {
               </Button>
               
               <Button
-                href="/linkedclient"
+                href="/tjanster"
                 variant="secondary"
                 size="lg"
                 className="bg-white hover:bg-[#EDEDED] text-[#0A0A0A] px-8 py-4 font-semibold text-base border-none"
               >
-                Se LinkedClient
+                Se tjänsterna
               </Button>
             </div>
           </Reveal>
